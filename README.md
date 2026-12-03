@@ -31,7 +31,7 @@ The screenshot shows an earlier appearance; the current dashboard uses Umbraco's
 Run this in your Umbraco web project with the package feed configured.
 
 ```sh
-dotnet add package ContentInventory.Report.Umbraco --version 1.0.0
+dotnet add package ContentInventory.Report.Umbraco --version 1.0.1
 ```
 
 Restart the application, then select **Content inventory** in the backoffice **Content** section. Umbraco registers the dashboard automatically from the package manifest.
@@ -39,7 +39,7 @@ Restart the application, then select **Content inventory** in the backoffice **C
 To try a package built from this checkout, use the build and pack commands below, then install it from the local output folder:
 
 ```sh
-dotnet add package ContentInventory.Report.Umbraco --version 1.0.0 --source <absolute-path-to-repository>/src/Umbraco.ContentInventory.Report/bin/Release
+dotnet add package ContentInventory.Report.Umbraco --version 1.0.1 --source <absolute-path-to-repository>/src/Umbraco.ContentInventory.Report/bin/Release
 ```
 
 ## Using the report
@@ -103,4 +103,4 @@ The package is written to `src/Umbraco.ContentInventory.Report/bin/Release/`. Th
 
 ## Release notes
 
-The package version is **1.0.0**. The current source also includes review filters, scan comparisons, remembered views and a responsive dashboard layout. See [Unreleased changes](CHANGELOG.md#unreleased) for changes pending release and [1.0.0](CHANGELOG.md#100) for the initial release notes.
+The package version is **1.0.1**. The current source includes review filters, scan comparisons, remembered views and a responsive dashboard layout. See [1.0.1](CHANGELOG.md#101) for the release notes and [1.0.0](CHANGELOG.md#100) for the initial release notes.

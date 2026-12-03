@@ -77,7 +77,7 @@ export default class ContentInventoryElement extends UmbElementMixin(HTMLElement
           <span aria-hidden="true">·</span>
           <a href="https://github.com/Alaeddinalhamoud/Umbraco.ContentInventory.Report" target="_blank" rel="noopener noreferrer">GitHub repository<span class="sr-only"> (opens in a new tab)</span></a>
           <span aria-hidden="true">·</span>
-          <span>v1.0.0</span>
+          <span>v1.0.1</span>
           <p class="author-credit">Made with ❤️ by <a href="https://uk.linkedin.com/in/alaeddin-alhamoud" target="_blank" rel="noopener noreferrer">Alaeddin Alhamoud<span class="sr-only"> (opens in a new tab)</span></a></p>
         </footer>
       </section>`;
