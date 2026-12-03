@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RazorLangVersion>8.0</RazorLangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <StaticWebAssetBasePath>/</StaticWebAssetBasePath>
+    <IsPackable>true</IsPackable>
+    <PackageId>ContentInventory.Report.Umbraco</PackageId>
+    <Product>Umbraco.ContentInventory.Report</Product>
+    <Title>Umbraco Content Inventory Report</Title>
+    <Version>1.0.0</Version>
+    <Authors>Alaeddin Alhamoud</Authors>
+    <Description>Adds a read-only Content section dashboard for auditing Umbraco pages and publication status, with CSV export and background refresh.</Description>
+    <PackageReleaseNotes>Initial release for Umbraco 17. Adds a searchable content inventory, published and unpublished counts and chart, content type and publication status filters, CSV export, and background snapshot refresh.</PackageReleaseNotes>
+    <PackageTags>umbraco;umbraco17;backoffice;editor;content-inventory</PackageTags>
+    <PackageProjectUrl>https://github.com/Alaeddinalhamoud/Umbraco.ContentInventory.Report</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Alaeddinalhamoud/Umbraco.ContentInventory.Report</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Umbraco.Cms.Web.Common" Version="17.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" Link="README.md" />
+    <None Include="../../CHANGELOG.md" Pack="true" PackagePath="/" Link="CHANGELOG.md" />
+    <None Include="../../docs/images/content-inventory-report.png" Pack="true" PackagePath="docs/images/" Link="docs/images/content-inventory-report.png" />
+    <None Update="icon.png" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

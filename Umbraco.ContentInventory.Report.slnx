@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Umbraco.ContentInventory.Report/Umbraco.ContentInventory.Report.csproj" />
+  <Project Path="tests/ContentInventory.Checks/ContentInventory.Checks.csproj" />
+</Solution>

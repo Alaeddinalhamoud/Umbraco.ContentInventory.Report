@@ -1,0 +1,23 @@
+{
+  "$schema": "../../umbraco-package-schema.json",
+  "id": "Umbraco.ContentInventory.Report",
+  "name": "Umbraco Content Inventory Report",
+  "version": "1.0.0",
+  "extensions": [
+    {
+      "type": "dashboard",
+      "alias": "UmbContentInventory.Dashboard.ContentInventory",
+      "name": "Umbraco Content Inventory Report",
+      "element": "/App_Plugins/ContentInventory/content-inventory.element.js?v=38",
+      "weight": 50,
+      "meta": {
+        "label": "Content inventory",
+        "pathname": "content-inventory",
+        "icon": "icon-document"
+      },
+      "conditions": [
+        { "alias": "Umb.Condition.SectionAlias", "match": "Umb.Section.Content" }
+      ]
+    }
+  ]
+}
